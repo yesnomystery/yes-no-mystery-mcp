@@ -1,7 +1,8 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.yesnomystery/yes-no-mystery-mcp",
-  "description": "Search 1,000+ lateral thinking puzzles (turtle soup) across 12 languages and play solo against an AI host via yes/no questioning.",
+  "title": "YesNoMystery Lateral Thinking Puzzles",
+  "description": "Play 1,000+ lateral thinking puzzles (turtle soup) in 12 languages with an AI yes/no host.",
   "repository": {
     "url": "https://github.com/yesnomystery/yes-no-mystery-mcp",
     "source": "github"

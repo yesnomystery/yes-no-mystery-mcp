@@ -45,6 +45,10 @@
   "author": "YesNoMystery Team",
   "homepage": "https://www.lateralthinkingpuzzles.org",
   "license": "MIT",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/yesnomystery/yes-no-mystery-mcp.git"
