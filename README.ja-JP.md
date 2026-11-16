@@ -1,6 +1,6 @@
 # YesNoMystery MCP サーバー（ウミガメのスープ / 水平思考クイズ）
 
-**[公式サイト](https://www.lateralthinkingpuzzles.org/ja)** | **[問題一覧](https://www.lateralthinkingpuzzles.org/ja/puzzle)** | **[コミュニティ問題](https://www.lateralthinkingpuzzles.org/ja/community)** | [English](./README.md) | [简体中文](./README.zh-CN.md)
+**[公式サイト](https://lateralthinkingpuzzles.org/ja)** | **[問題一覧](https://lateralthinkingpuzzles.org/ja/puzzle)** | **[コミュニティ問題](https://lateralthinkingpuzzles.org/ja/community)** | [English](./README.md) | [简体中文](./README.zh-CN.md)
 
 Claude や Cursor などの MCP 対応クライアントから、**12 言語・1,000 問以上の公式ウミガメのスープ＆公開 UGC 問題**を検索・推理できる公式 MCP サーバーです。
 
@@ -29,7 +29,7 @@ Claude や Cursor などの MCP 対応クライアントから、**12 言語・1
 ### リモート Streamable HTTP
 
 ```text
-https://www.lateralthinkingpuzzles.org/api/mcp
+https://lateralthinkingpuzzles.org/api/mcp
 ```
 
 ## ライセンス

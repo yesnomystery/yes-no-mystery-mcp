@@ -43,7 +43,7 @@
     "game"
   ],
   "author": "YesNoMystery Team",
-  "homepage": "https://www.lateralthinkingpuzzles.org",
+  "homepage": "https://lateralthinkingpuzzles.org",
   "license": "MIT",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/",

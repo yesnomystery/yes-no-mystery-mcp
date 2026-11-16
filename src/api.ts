@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 
-export const CANONICAL_SITE_URL = 'https://www.lateralthinkingpuzzles.org';
+export const CANONICAL_SITE_URL = 'https://lateralthinkingpuzzles.org';
 export const DEFAULT_API_BASE_URL = `${CANONICAL_SITE_URL}/api/mcp`;
 export const PACKAGE_VERSION = '1.0.0';
 export const USER_AGENT = `yes-no-mystery-mcp/${PACKAGE_VERSION} (+${CANONICAL_SITE_URL})`;

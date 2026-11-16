@@ -1,6 +1,6 @@
 # YesNoMystery MCP 服务器（汤问 AI 海龟汤）
 
-**[汤问官网](https://www.lateralthinkingpuzzles.org/zh)** | **[全部海龟汤题库](https://www.lateralthinkingpuzzles.org/zh/puzzle)** | **[玩家创作广场](https://www.lateralthinkingpuzzles.org/zh/community)** | [English](./README.md) | [日本語](./README.ja-JP.md)
+**[汤问官网](https://lateralthinkingpuzzles.org/zh)** | **[全部海龟汤题库](https://lateralthinkingpuzzles.org/zh/puzzle)** | **[玩家创作广场](https://lateralthinkingpuzzles.org/zh/community)** | [English](./README.md) | [日本語](./README.ja-JP.md)
 
 让 Claude、Cursor 等支持 MCP 的 AI 客户端直接搜索并游玩 **12 种语言、1000+ 道官方与公开玩家创作（UGC）海龟汤谜题**。
 
@@ -29,7 +29,7 @@
 ### 方式二：远程 Streamable HTTP
 
 ```text
-https://www.lateralthinkingpuzzles.org/api/mcp
+https://lateralthinkingpuzzles.org/api/mcp
 ```
 
 ## 开源协议

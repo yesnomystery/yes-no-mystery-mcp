@@ -2,11 +2,11 @@
 
 # YesNoMystery MCP Server
 
-Official [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server for **[YesNoMystery — Lateral Thinking Puzzles](https://www.lateralthinkingpuzzles.org)** (*Turtle Soup / Black Stories / Situation Puzzles*).
+Official [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server for **[YesNoMystery — Lateral Thinking Puzzles](https://lateralthinkingpuzzles.org)** (*Turtle Soup / Black Stories / Situation Puzzles*).
 
 Search **1,000+ official mysteries and public community puzzles across 12 languages**, ask an AI game host yes/no deduction questions (with or without conversation history), track clue progress (0–120 scale), and reveal solutions using the exact same dynamic credit rules as the website.
 
-**[Play on Website](https://www.lateralthinkingpuzzles.org)** | **[Browse Puzzles](https://www.lateralthinkingpuzzles.org/puzzle)** | **[Community Mysteries](https://www.lateralthinkingpuzzles.org/community)** | [简体中文](./README.zh-CN.md) | [日本語](./README.ja-JP.md)
+**[Play on Website](https://lateralthinkingpuzzles.org)** | **[Browse Puzzles](https://lateralthinkingpuzzles.org/puzzle)** | **[Community Mysteries](https://lateralthinkingpuzzles.org/community)** | [简体中文](./README.zh-CN.md) | [日本語](./README.ja-JP.md)
 
 ---
 
@@ -55,7 +55,7 @@ You can also invoke the keyword alias CLI package:
 Connect directly to the hosted MCP endpoint:
 
 ```text
-https://www.lateralthinkingpuzzles.org/api/mcp
+https://lateralthinkingpuzzles.org/api/mcp
 ```
 
 ---
@@ -73,17 +73,17 @@ https://www.lateralthinkingpuzzles.org/api/mcp
 
 ## Optional Environment Variables (stdio mode)
 
-- `YES_NO_MYSTERY_API_BASE_URL` — Override API base URL (default: `https://www.lateralthinkingpuzzles.org/api/mcp`)
+- `YES_NO_MYSTERY_API_BASE_URL` — Override API base URL (default: `https://lateralthinkingpuzzles.org/api/mcp`)
 - `YES_NO_MYSTERY_TIMEOUT_MS` — Request timeout in milliseconds (default: `45000`)
 
 ---
 
 ## Play More on YesNoMystery
 
-- English Puzzles: [lateralthinkingpuzzles.org/puzzle](https://www.lateralthinkingpuzzles.org/puzzle)
-- 简体中文海龟汤: [lateralthinkingpuzzles.org/zh](https://www.lateralthinkingpuzzles.org/zh)
-- 繁體中文海龜湯: [lateralthinkingpuzzles.org/zh-TW](https://www.lateralthinkingpuzzles.org/zh-TW)
-- 日本語ウミガメのスープ: [lateralthinkingpuzzles.org/ja](https://www.lateralthinkingpuzzles.org/ja)
+- English Puzzles: [lateralthinkingpuzzles.org/puzzle](https://lateralthinkingpuzzles.org/puzzle)
+- 简体中文海龟汤: [lateralthinkingpuzzles.org/zh](https://lateralthinkingpuzzles.org/zh)
+- 繁體中文海龜湯: [lateralthinkingpuzzles.org/zh-TW](https://lateralthinkingpuzzles.org/zh-TW)
+- 日本語ウミガメのスープ: [lateralthinkingpuzzles.org/ja](https://lateralthinkingpuzzles.org/ja)
 
 ## License
 
