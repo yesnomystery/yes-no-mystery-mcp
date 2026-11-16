@@ -1,0 +1,44 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.yesnomystery/yes-no-mystery-mcp",
+  "description": "Search 1,000+ lateral thinking puzzles (turtle soup) across 12 languages and play solo against an AI host via yes/no questioning.",
+  "repository": {
+    "url": "https://github.com/yesnomystery/yes-no-mystery-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.lateralthinkingpuzzles.org",
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "yes-no-mystery-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "YES_NO_MYSTERY_API_BASE_URL",
+          "description": "Optional override for the YesNoMystery MCP HTTP API base URL",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": false
+        },
+        {
+          "name": "YES_NO_MYSTERY_TIMEOUT_MS",
+          "description": "Optional upstream HTTP timeout in milliseconds (default 45000)",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": false
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.lateralthinkingpuzzles.org/api/mcp"
+    }
+  ]
+}

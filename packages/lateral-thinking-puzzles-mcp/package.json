@@ -1,0 +1,40 @@
+{
+  "name": "lateral-thinking-puzzles-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Lateral Thinking Puzzles (Turtle Soup / Black Stories) powered by YesNoMystery — search 1,000+ mysteries in 12 languages and play solo with an AI host.",
+  "type": "module",
+  "bin": {
+    "lateral-thinking-puzzles-mcp": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "lateral-thinking-puzzles",
+    "lateral-thinking",
+    "turtle-soup",
+    "situation-puzzles",
+    "yes-no-mystery",
+    "riddles",
+    "black-stories",
+    "mystery-game"
+  ],
+  "author": "YesNoMystery Team",
+  "homepage": "https://www.lateralthinkingpuzzles.org",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yesnomystery/yes-no-mystery-mcp.git",
+    "directory": "packages/lateral-thinking-puzzles-mcp"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "yes-no-mystery-mcp": "^1.0.0"
+  }
+}

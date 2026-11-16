@@ -1,0 +1,68 @@
+{
+  "name": "yes-no-mystery-mcp",
+  "version": "1.0.0",
+  "mcpName": "io.github.yesnomystery/yes-no-mystery-mcp",
+  "description": "Official MCP server for YesNoMystery (Lateral Thinking Puzzles & Turtle Soup). Search 1,000+ mysteries in 12 languages and play solo with an AI host via yes/no questions.",
+  "type": "module",
+  "main": "dist/index.js",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "bin": {
+    "yes-no-mystery-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "server.json",
+    "README.md",
+    "README.zh-CN.md",
+    "README.ja-JP.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "prepublishOnly": "npm run build",
+    "start": "node dist/index.js",
+    "smoke": "tsx scripts/smoke.ts"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "yes-no-mystery",
+    "lateral-thinking-puzzles",
+    "lateral-thinking",
+    "turtle-soup",
+    "situation-puzzles",
+    "20-questions",
+    "yes-or-no-game",
+    "dark-riddles",
+    "black-stories",
+    "mystery-game",
+    "detective",
+    "puzzle",
+    "game"
+  ],
+  "author": "YesNoMystery Team",
+  "homepage": "https://www.lateralthinkingpuzzles.org",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yesnomystery/yes-no-mystery-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yesnomystery/yes-no-mystery-mcp/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.4.0",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.4.0",
+    "@types/node": "^20.19.9",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3"
+  }
+}
