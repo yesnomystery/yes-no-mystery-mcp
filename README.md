@@ -78,6 +78,12 @@ https://lateralthinkingpuzzles.org/api/mcp
 
 ---
 
+## Try it on Glama
+
+[![YesNoMystery MCP server](https://glama.ai/mcp/servers/yesnomystery/yes-no-mystery-mcp/badges/score.svg)](https://glama.ai/mcp/servers/yesnomystery/yes-no-mystery-mcp)
+
+The listing on Glama shows the server's tools and its quality score, and you can test it online with [MCP Inspector](https://glama.ai/mcp/inspector) before installing anything.
+
 ## Play More on YesNoMystery
 
 - English Puzzles: [lateralthinkingpuzzles.org/puzzle](https://lateralthinkingpuzzles.org/puzzle)
